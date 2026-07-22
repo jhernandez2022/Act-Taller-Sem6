@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nombre": "Jonathan",
+    "apellido": "Hernández",
+    "correo": "jonathan@gmail.com",
+    "telefono": "55551234"
+  }
+]

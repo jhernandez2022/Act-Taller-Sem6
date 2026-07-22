@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nombre": "Teclado Mecánico",
+    "descripcion": "Teclado RGB",
+    "precio": 350,
+    "stock": 10
+  }
+]

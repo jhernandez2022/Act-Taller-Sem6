@@ -1,0 +1,24 @@
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de compilación de TypeScript
+dist/
+build/
+
+# Variables de entorno y configuración sensible
+.env
+.env.local
+
+# Logs y depuración
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Cache de VS Code o IDEs
+.vscode/
+.idea/
